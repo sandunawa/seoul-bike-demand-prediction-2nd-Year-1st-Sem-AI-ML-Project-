@@ -1,0 +1,50 @@
+[
+  {
+    "notebook": "00_Dataset_EDA.ipynb",
+    "executed_code_cells": 20,
+    "total_code_cells": 20,
+    "errors": []
+  },
+  {
+    "notebook": "01_Member1_Linear_Regression.ipynb",
+    "executed_code_cells": 26,
+    "total_code_cells": 26,
+    "errors": []
+  },
+  {
+    "notebook": "02_Member2_Random_Forest.ipynb",
+    "executed_code_cells": 26,
+    "total_code_cells": 26,
+    "errors": []
+  },
+  {
+    "notebook": "03_Member3_Decision_Tree.ipynb",
+    "executed_code_cells": 26,
+    "total_code_cells": 26,
+    "errors": []
+  },
+  {
+    "notebook": "04_Member4_KNN.ipynb",
+    "executed_code_cells": 26,
+    "total_code_cells": 26,
+    "errors": []
+  },
+  {
+    "notebook": "05_Member5_SVR.ipynb",
+    "executed_code_cells": 26,
+    "total_code_cells": 26,
+    "errors": []
+  },
+  {
+    "notebook": "06_Member6_MLP.ipynb",
+    "executed_code_cells": 26,
+    "total_code_cells": 26,
+    "errors": []
+  },
+  {
+    "notebook": "07_All_Model_Comparison.ipynb",
+    "executed_code_cells": 22,
+    "total_code_cells": 22,
+    "errors": []
+  }
+]

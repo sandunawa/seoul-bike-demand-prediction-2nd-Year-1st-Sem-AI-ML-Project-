@@ -1,0 +1,9 @@
+{
+  "model": "Support Vector Regression",
+  "source_metrics": "SeoulBike_Results/All_6_Models_Comparison.csv",
+  "CV_MAE": 449.08788025232747,
+  "test_MAE": 355.42303522705106,
+  "test_RMSE": 492.13344011619535,
+  "test_R2": 0.3561658270257885,
+  "note": "Metrics copied from existing saved results; not new retraining."
+}

@@ -1,0 +1,9 @@
+{
+  "model": "Linear Regression",
+  "source_metrics": "SeoulBike_Results/All_6_Models_Comparison.csv",
+  "CV_MAE": 456.7505651820404,
+  "test_MAE": 314.292096983141,
+  "test_RMSE": 412.11695003492144,
+  "test_R2": 0.5485088662316203,
+  "note": "Metrics copied from existing saved results; not new retraining."
+}

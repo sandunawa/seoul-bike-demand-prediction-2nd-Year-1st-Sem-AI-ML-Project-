@@ -1,0 +1,9 @@
+{
+  "model": "Random Forest",
+  "source_metrics": "SeoulBike_Results/All_6_Models_Comparison.csv",
+  "CV_MAE": 304.36794140030446,
+  "test_MAE": 216.79826864535767,
+  "test_RMSE": 314.6595790815251,
+  "test_R2": 0.7367973928815421,
+  "note": "Metrics copied from existing saved results; not new retraining."
+}

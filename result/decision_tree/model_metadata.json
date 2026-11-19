@@ -1,0 +1,9 @@
+{
+  "model": "Decision Tree",
+  "source_metrics": "SeoulBike_Results/All_6_Models_Comparison.csv",
+  "CV_MAE": 340.0671323476118,
+  "test_MAE": 251.23552249374168,
+  "test_RMSE": 375.9851033794709,
+  "test_R2": 0.6242062534410757,
+  "note": "Metrics copied from existing saved results; not new retraining."
+}

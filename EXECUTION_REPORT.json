@@ -1,0 +1,42 @@
+[
+  {
+    "notebook": "00_Dataset_EDA.ipynb",
+    "errors": [],
+    "seconds": 4
+  },
+  {
+    "notebook": "01_Member1_Linear_Regression.ipynb",
+    "errors": [],
+    "seconds": 8
+  },
+  {
+    "notebook": "02_Member2_Random_Forest.ipynb",
+    "errors": [],
+    "seconds": 13
+  },
+  {
+    "notebook": "03_Member3_Decision_Tree.ipynb",
+    "errors": [],
+    "seconds": 8
+  },
+  {
+    "notebook": "04_Member4_KNN.ipynb",
+    "errors": [],
+    "seconds": 5.5
+  },
+  {
+    "notebook": "05_Member5_SVR.ipynb",
+    "errors": [],
+    "seconds": 19
+  },
+  {
+    "notebook": "06_Member6_MLP.ipynb",
+    "errors": [],
+    "seconds": 13
+  },
+  {
+    "notebook": "07_All_Model_Comparison.ipynb",
+    "errors": [],
+    "seconds": 3
+  }
+]

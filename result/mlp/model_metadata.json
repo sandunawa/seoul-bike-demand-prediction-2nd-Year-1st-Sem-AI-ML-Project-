@@ -1,0 +1,9 @@
+{
+  "model": "Neural Network (MLP)",
+  "source_metrics": "SeoulBike_Results/All_6_Models_Comparison.csv",
+  "CV_MAE": 446.0164573497103,
+  "test_MAE": 274.1229479704284,
+  "test_RMSE": 370.1086472753527,
+  "test_R2": 0.635861384751711,
+  "note": "Metrics copied from existing saved results; not new retraining."
+}

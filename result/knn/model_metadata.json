@@ -1,0 +1,9 @@
+{
+  "model": "K-Nearest Neighbors",
+  "source_metrics": "SeoulBike_Results/All_6_Models_Comparison.csv",
+  "CV_MAE": 402.9453122758681,
+  "test_MAE": 385.17168407809817,
+  "test_RMSE": 511.3954816615643,
+  "test_R2": 0.3047803395713891,
+  "note": "Metrics copied from existing saved results; not new retraining."
+}
